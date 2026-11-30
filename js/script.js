@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // ======================================
     // FORMULARIO Y ALMACENAMIENTO LOCAL
     // ======================================
-
+/*
     const formulario = document.querySelector("#contacto form");
 
     // Usar nuestras propias validaciones de JavaScript
@@ -124,6 +124,6 @@ document.addEventListener("DOMContentLoaded", function () {
         formulario.reset();
 
     });
-
+*/
 
 });

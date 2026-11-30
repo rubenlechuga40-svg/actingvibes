@@ -7,28 +7,24 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
     <meta name="description"
-          content="ActingVibes, un espacio dedicado al teatro,
-          la actuación y la formación artística.">
+          content="ActingVibes, un espacio dedicado al teatro, la actuación y la formación artística.">
     <meta name="keywords"
-          content="ActingVibes, teatro, actuación, casting,
-          talleres, expresión corporal">
+          content="ActingVibes, teatro, actuación, casting, talleres, expresión corporal">
 
     <title>ActingVibes | El talento cobra vida</title>
-    <link rel="stylesheet" href="estilos.css">
-</head>
 
+    <!-- ESTILOS CSS -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
 
 <body>
 
-   
-<header>
-    <h1>🎭 ActingVibes</h1>
-    <p>Donde el talento cobra vida</p>
-    <p id="reloj">Cargando hora...</p>
-</header>
-
-
-    
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>🎭 ActingVibes</h1>
+        <p>Donde el talento cobra vida</p>
+        <p id="reloj">Cargando hora...</p>
+    </header>
 
     <!-- MENÚ DE NAVEGACIÓN -->
     <nav>
@@ -37,6 +33,7 @@
             <li><a href="#servicios">Servicios</a></li>
             <li><a href="#nosotros">Nosotros</a></li>
             <li><a href="#contacto">Contacto</a></li>
+            <li><a href="php/login.php">Administradores</a></li>
         </ul>
     </nav>
 
@@ -166,7 +163,7 @@
                 información sobre nuestros talleres.
             </p>
 
-            <form action="#" method="POST">
+            <form action="php/procesar_contacto.php" method="POST">
 
                 <label for="nombre">
                     Nombre completo:
@@ -201,21 +198,27 @@
                 <label for="servicio">
                     Servicio de interés:
                 </label>
+
                 <select id="servicio"
                         name="servicio"
                         required>
+
                     <option value="">
                         Selecciona un servicio
                     </option>
+
                     <option value="actuacion">
                         Actuación teatral
                     </option>
+
                     <option value="casting">
                         Preparación para castings
                     </option>
+
                     <option value="expresion">
                         Expresión corporal
                     </option>
+
                 </select>
 
                 <br><br>
@@ -223,6 +226,7 @@
                 <label for="mensaje">
                     Mensaje:
                 </label>
+
                 <textarea id="mensaje"
                           name="mensaje"
                           rows="5"
@@ -249,8 +253,9 @@
         </p>
     </footer>
 
-<script src="script.js"></script>
+    <!-- ARCHIVOS JAVASCRIPT -->
+    <script src="js/script.js"></script>
+    <script src="js/geolocalizacion.js"></script>
 
 </body>
-
 </html>
