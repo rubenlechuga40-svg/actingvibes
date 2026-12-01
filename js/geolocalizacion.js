@@ -15,6 +15,7 @@ const UBICACION_RESPALDO = {
 let ubicacionActual = null;
 
 // Ejecutar al cargar la página
+
 document.addEventListener("DOMContentLoaded", () => {
 
     const boton = document.getElementById("btnClima");
@@ -24,8 +25,27 @@ document.addEventListener("DOMContentLoaded", () => {
         boton.addEventListener("click", consultarClima);
     }
 
+    // Intentar obtener la ubicación real
     obtenerUbicacionDispositivo();
+
+    // Respaldo si la ubicación tarda demasiado
+    setTimeout(() => {
+
+        if (ubicacionActual === null) {
+
+            console.warn(
+                "La ubicación está tardando. Activando respaldo."
+            );
+
+            usarUbicacionRespaldo(
+                "Tiempo de espera adicional agotado."
+            );
+        }
+
+    }, 15000);
+
 });
+
 
 // Mostrar mensajes dentro de ActingVibes
 function mostrarEstado(mensaje) {
